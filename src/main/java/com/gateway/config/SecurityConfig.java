@@ -71,7 +71,8 @@ public class SecurityConfig {
                         // --- 3b. JOB MANAGEMENT PÚBLICO ---
                         .pathMatchers(
                                 "/api/v2/job-management/schedules",
-                                "/api/v2/job-management/absences"
+                                "/api/v2/job-management/absences",
+                                "/api/v2/job-management/published-days"
                         ).permitAll()
 
                         // --- 4. RUTAS PROTEGIDAS GENERALES ---
